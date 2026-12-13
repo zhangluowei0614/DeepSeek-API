@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Native DeepSeek chat client"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "DeepSeek chat"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "DeepSeek"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "Used for voice input in chats"
+    }
+  ]
+}
